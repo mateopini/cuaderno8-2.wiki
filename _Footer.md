@@ -5,7 +5,7 @@ el hombre en busca del sentido
 **06-02-2024
 
 
-escribe lo que leyo
+el libro se trata de una historia contada por un superviviente de un campo de concentracion ya que era una de las epocas mas difisiles de la decda pasada ya que los prisioneros la pasaban muy mal en sus carceles ya que pasaban hambre y los golpeaban sin tener rason alguna
 
 
 **12-02-2024
